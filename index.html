@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salma | Video Editor</title>
+  <meta name="description" content="Portfolio of Salma, a video editor for social media, interviews and brand videos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/all.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="120" tabindex="0">
+
+
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top site-nav">
+    <div class="container">
+      <a class="navbar-brand brand" href="#home">Salma</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navMenu" aria-controls="navMenu"
+              aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tools">Tools</a></li>
+          <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
+          <li class="nav-item"><a class="nav-link" href="#process">Process</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-brand btn-sm" href="#contact">Let's talk</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-9">
+            <p class="hero-hello">Hi, I'm Salma, a video editor.</p>
+            <h1 class="hero-title">I turn raw footage into videos people watch to the end.</h1>
+            <p class="hero-text">
+              Reels, YouTube videos, interviews and brand films. I handle the cutting,
+              sound, color and titles, so you can focus on the story.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#work" class="btn btn-brand btn-lg">See my work</a>
+              <a href="#contact" class="btn btn-outline-brand btn-lg">Book an edit</a>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-wrap" aria-hidden="true">
+          <div class="timeline" id="timeline">
+            <div class="tl-top">
+              <span class="tl-title">Salma_Portfolio.prproj</span>
+              <span class="tl-timecode" id="timecode">00:00:00:00</span>
+            </div>
+
+            <div class="tl-scroll">
+              <div class="tl-body">
+                <div class="tl-row">
+                  <span class="tl-label">V2</span>
+                  <div class="tl-track">
+                    <div class="clip clip-amber" style="--left:6%;  --w:14%; --i:5">Title</div>
+                    <div class="clip clip-amber" style="--left:44%; --w:17%; --i:6">Lower third</div>
+                  </div>
+                </div>
+                <div class="tl-row">
+                  <span class="tl-label">V1</span>
+                  <div class="tl-track">
+                    <div class="clip clip-violet" style="--left:0%;  --w:20%; --i:1">Intro</div>
+                    <div class="clip clip-coral"  style="--left:21%; --w:30%; --i:2">Interview</div>
+                    <div class="clip clip-teal"   style="--left:52%; --w:22%; --i:3">B-roll</div>
+                    <div class="clip clip-violet" style="--left:75%; --w:25%; --i:4">Outro</div>
+                  </div>
+                </div>
+                <div class="tl-row">
+                  <span class="tl-label">A1</span>
+                  <div class="tl-track">
+                    <div class="clip clip-teal"  style="--left:0%;  --w:62%; --i:7">Music</div>
+                    <div class="clip clip-coral" style="--left:64%; --w:36%; --i:8">Voice-over</div>
+                  </div>
+                </div>
+
+                <div class="playhead" id="playhead"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="section">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-6" data-aos="fade-up">
+            <h2 class="section-title">About me</h2>
+            <p class="lead-text">
+              My name is Salma Gamal. I am a Digital Media student at Cairo University with a strong passion for graphic design, content creation, and media production. Experienced in social media management, UGC content creation, and voice-over, with a background in radio and TV presentation.
+            </p>
+            <p>
+              Skilled in graphic design for social media, content planning, and video editing, with basic knowledge of media buying. A highly organized and team-oriented individual, capable of working under pressure and eager to gain practical experience and grow in the media and marketing field.
+            </p>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="150">
+            <h3 class="mini-title">What I edit</h3>
+            <ul class="edit-list">
+              <li><strong>Short-form</strong><span>Reels, TikToks and Shorts with fast pacing and captions</span></li>
+              <li><strong>YouTube</strong><span>Long videos with clean cuts, sound and thumbnails</span></li>
+              <li><strong>Interviews</strong><span>Multi-camera edits, clear audio, lower thirds</span></li>
+              <li><strong>Brand videos</strong><span>Promos and ads with motion graphics and color grading</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="tools" class="section section-tint">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Tools I use</h2>
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-4" data-aos="fade-up">
+            <div class="tool-card">
+              <span class="tool-badge b-violet">Pr</span>
+              <div><h3>Premiere Pro</h3><p>Main editing: cuts, pacing and multi-camera work.</p></div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+            <div class="tool-card">
+              <span class="tool-badge b-coral">Ae</span>
+              <div><h3>After Effects</h3><p>Motion graphics, animated titles and transitions.</p></div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+            <div class="tool-card">
+              <span class="tool-badge b-teal">Dr</span>
+              <div><h3>DaVinci Resolve</h3><p>Color grading so every shot looks like it belongs.</p></div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-aos="fade-up">
+            <div class="tool-card">
+              <span class="tool-badge b-amber">Cc</span>
+              <div><h3>CapCut</h3><p>Quick social edits with captions and effects.</p></div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+            <div class="tool-card">
+              <span class="tool-badge b-violet">Ps</span>
+              <div><h3>Photoshop</h3><p>Thumbnails, covers and still graphics.</p></div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+            <div class="tool-card">
+              <span class="tool-badge b-coral">Au</span>
+              <div><h3>Audition</h3><p>Noise removal and sound mixing.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Selected work</h2>
+        <p class="section-sub" data-aos="fade-up">Click a video to watch it.</p>
+
+        <div class="row g-4">
+
+          <div class="col-md-6" data-aos="fade-up">
+            <button class="work-card" type="button" data-bs-toggle="modal" data-bs-target="#videoModal"
+                    data-video="https://drive.google.com/file/d/17B1TxBgTk6z1XudC0t2gsgYhFHAjSCmW/view?usp=sharing" data-title="Educational platform ad">
+              <span class="work-thumb thumb-1">
+                <img src="images/benefit-mob-B73bx1jP.png" alt="">
+                <span class="play-btn" aria-hidden="true"></span></span>
+              <span class="work-info">
+                <strong>Educational platform ad</strong>
+                <span>23 sec · Motion graphics, color grading</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <button class="work-card" type="button" data-bs-toggle="modal" data-bs-target="#videoModal"
+                    data-video="https://drive.google.com/file/d/1TN_uqQFVpMFUwh7i6ZTsAm0HhjW572Fh/view?usp=sharing" data-title="Coffee ad">
+              <span class="work-thumb thumb-2">
+                <img src="images/coffee.jpg" alt="">
+                <span class="play-btn" aria-hidden="true"></span>
+              </span>
+              <span class="work-info">
+                <strong>Coffee ad</strong>
+                <span> 1:32 min · Multi-camera, sound cleanup</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="col-md-6" data-aos="fade-up">
+            <button class="work-card" type="button" data-bs-toggle="modal" data-bs-target="#videoModal"
+                    data-video="https://drive.google.com/file/d/1SEG2BnTgqDVkI16Xp5vFdBtxfBFVftl2/view?usp=sharing" data-title="Reels pack">
+              <span class="work-thumb thumb-3">
+                <img src="images/v.png" alt="">
+                <span class="play-btn" aria-hidden="true"></span>
+              </span>
+              <span class="work-info">
+                <strong>Instagram reel</strong>
+                <span>1:05 min each · Captions, fast cuts</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <button class="work-card" type="button" data-bs-toggle="modal" data-bs-target="#videoModal"
+                    data-video="https://drive.google.com/file/d/1OYlUzDsL_ZTT3Yr5IIktRb5ov_KRP_Fs/view?usp=sharing" data-title="YouTube vlog">
+              <span class="work-thumb thumb-4">
+                <img src="images/images.jpeg" alt="">
+                <span class="play-btn" aria-hidden="true"></span>
+              </span>
+              <span class="work-info">
+                <strong>Series title sequence</strong>
+                <span>1:36 min · Storytelling, music, thumbnail</span>
+              </span>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <section id="process" class="section section-tint">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">How we'll work together</h2>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3" data-aos="fade-up">
+            <div class="step"><span class="step-num">1</span>
+              <h3>Brief</h3><p>You send the footage and tell me the goal, length and style.</p></div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="80">
+            <div class="step"><span class="step-num">2</span>
+              <h3>Rough cut</h3><p>I build the story and share a first version to review.</p></div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="160">
+            <div class="step"><span class="step-num">3</span>
+              <h3>Polish</h3><p>I add sound, color, titles and your feedback.</p></div>
+          </div>
+          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="240">
+            <div class="step"><span class="step-num">4</span>
+              <h3>Delivery</h3><p>You get the final files in the right format for each platform.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5" data-aos="fade-up">
+            <h2 class="section-title">Have a video to edit?</h2>
+            <p class="lead-text">Tell me about your project. I usually reply within a day.</p>
+            <ul class="contact-list">
+              <li><a href="mailto:salma@example.com">salma@example.com</a></li>
+              <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+              <li><a href="#" target="_blank" rel="noopener">YouTube</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-7" data-aos="fade-up" data-aos-delay="120">
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="mb-3">
+                <label for="name" class="form-label">Your name</label>
+                <input type="text" class="form-control" id="name" required>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Your email</label>
+                <input type="email" class="form-control" id="email" required>
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">About your project</label>
+                <textarea class="form-control" id="message" rows="4" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-brand btn-lg">Send message</button>
+              <p class="form-note" id="formNote" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <span>Salma, Video Editor</span>
+      <span>&copy; <span id="year">2026</span> All rights reserved</span>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="videoModal" tabindex="-1" aria-labelledby="videoModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content video-modal">
+        <div class="modal-header border-0">
+          <h2 class="modal-title fs-5" id="videoModalTitle">Video</h2>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body pt-0">
+          <div class="ratio ratio-16x9">
+            <iframe id="videoFrame" src="" title="Video player" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <p class="video-empty" id="videoEmpty" hidden>
+            No video link yet. Open index.html and paste a YouTube embed link in this card's data-video.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
